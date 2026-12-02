@@ -141,10 +141,10 @@ struct PlannerResult
  */
 struct PlannerConfig
 {
-    double accuracy = 10.0 / 100.0;
+    double accuracy = 5.0 / 100.0;
     double closure_err_threshold_ang = 1e-4;
     double closure_err_threshold_lin = 1e-5;
-    int ik_max_itr = 200;
+    int ik_max_itr = 1000;
     UpdateMethod update_method = UpdateMethod::BEST;
 };
 
